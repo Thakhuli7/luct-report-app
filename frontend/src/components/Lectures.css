@@ -1,0 +1,39 @@
+/* Lectures.css */
+.lecture-management {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.lecture-table {
+  margin-top: 20px;
+}
+
+.progress {
+  height: 8px;
+}
+
+.feature-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.lecture-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.enrollment-progress {
+  min-width: 80px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .lecture-actions {
+    flex-direction: column;
+  }
+  
+  .lecture-actions button {
+    width: 100%;
+  }
+}

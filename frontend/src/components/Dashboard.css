@@ -1,0 +1,188 @@
+/* Dashboard Container */
+.dashboard-container {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+/* Sidebar Styles */
+.sidebar-col {
+  padding: 0;
+}
+
+.sidebar {
+  background: linear-gradient(180deg, #2c3e50 0%, #34495e 100%);
+  color: rgb(252, 249, 249);
+  height: 100vh;
+  position: fixed;
+  width: 250px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+  overflow-y: auto;
+}
+
+.sidebar-header {
+  padding: 2rem 1rem;
+  text-align: center;
+  border-bottom: 1px solid #4a6572;
+}
+
+.sidebar-header h4 {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #3498db;
+}
+
+.sidebar-header p {
+  margin: 0;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+.sidebar-header small {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 1rem 0;
+  margin: 0;
+}
+
+.sidebar-menu li {
+  margin: 0;
+}
+
+.sidebar-menu a {
+  display: block;
+  padding: 0.75rem 1.5rem;
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+  font-size: 0.95rem;
+}
+
+.sidebar-menu a:hover {
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  border-left-color: #3498db;
+  text-decoration: none;
+}
+
+.sidebar-menu a.active {
+  background: rgba(52, 152, 219, 0.2);
+  color: #fff;
+  border-left-color: #3498db;
+}
+
+.sidebar-menu .logout-link {
+  color: #e74c3c !important;
+}
+
+.sidebar-menu .logout-link:hover {
+  background: rgba(231, 76, 60, 0.1);
+  border-left-color: #e74c3c;
+}
+
+/* Main Content Styles */
+.main-content-col {
+  margin-left: 250px;
+  padding: 2rem;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+/* Card Enhancements */
+.card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.card .btn {
+  border-radius: 25px;
+  padding: 0.5rem 1.5rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.card .btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .sidebar-col {
+    display: none;
+  }
+  
+  .main-content-col {
+    margin-left: 0;
+    padding: 1rem;
+  }
+  
+  .sidebar {
+    width: 100%;
+    position: relative;
+    height: auto;
+  }
+  
+  .sidebar-menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .sidebar-menu li {
+    flex: 1;
+    min-width: 120px;
+  }
+  
+  .sidebar-menu a {
+    text-align: center;
+    padding: 0.5rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* Additional responsive adjustments */
+@media (max-width: 576px) {
+  .main-content-col {
+    padding: 0.5rem;
+  }
+  
+  .card .btn {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}
+
+/* Animation for sidebar items */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.sidebar-menu li {
+  animation: slideIn 0.3s ease forwards;
+}
+
+.sidebar-menu li:nth-child(1) { animation-delay: 0.1s; }
+.sidebar-menu li:nth-child(2) { animation-delay: 0.2s; }
+.sidebar-menu li:nth-child(3) { animation-delay: 0.3s; }
+.sidebar-menu li:nth-child(4) { animation-delay: 0.4s; }
+.sidebar-menu li:nth-child(5) { animation-delay: 0.5s; }
+.sidebar-menu li:nth-child(6) { animation-delay: 0.6s; }
